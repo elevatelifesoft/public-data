@@ -1,0 +1,13 @@
+{
+  "latestVersionCode": 1,
+  "minimumSupportedVersionCode": 1,
+  "games": {
+    "showAll": true,
+    "launched": ["layoffs", "skyrescue", "bricks"],
+    "comingSoon": ["slice", "gravity"],
+    "releaseDates": {
+      "slice": "December 2026",
+      "bricks": "Soon"
+    }
+  }
+}
